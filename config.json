@@ -80,6 +80,7 @@
   ],
   "filter_groups": {
     "MAIN_GROUP": [
+      "market_value.filter",
       "scroll_of_wisdom.filter",
       "gold.filter",
       "gacha.filter",
@@ -124,6 +125,7 @@
       "salvage.filter"
     ],
     "TEMPLE_GROUP": [
+      "market_value.filter",
       "map_temple.filter",
       "content/incursion.filter",
       "content/ritual_omen.filter",
@@ -134,6 +136,7 @@
       "gear/rarity_magic.filter"
     ],
     "DONT_RARE_GROUP": [
+      "market_value.filter",
       "scroll_of_wisdom.filter",
       "gold.filter",
       "gacha.filter",
@@ -177,6 +180,58 @@
       "unique/weapon.filter",
       "unique/sanctum.filter",
       "salvage.filter"
+    ]
+  },
+  "market_value": {
+    "enabled": true,
+    "league": "auto",
+    "output_file": "market_value.filter",
+    "types": [
+      "Currency",
+      "Fragments",
+      "Abyss",
+      "LineageSupportGems",
+      "Essences",
+      "SoulCores",
+      "Idols",
+      "Runes",
+      "Ritual",
+      "Expedition",
+      "Delirium",
+      "Breach",
+      "Verisium"
+    ],
+    "min_volume": 1.0,
+    "tiers": [
+      {
+        "name": "S",
+        "min_divine": 1.0
+      },
+      {
+        "name": "A",
+        "min_divine": 0.25
+      },
+      {
+        "name": "B",
+        "min_divine": 0.1
+      }
+    ],
+    "exclude": [
+      "Mirror of Kalandra",
+      "Divine Orb",
+      "Hinekora's Lock",
+      "Fracturing Orb",
+      "Omen of Chaotic Rarity",
+      "Omen of Chaotic Quantity",
+      "Omen of Chaotic Monsters",
+      "Omen of Chaotic Effectiveness",
+      "Brutus' Brain",
+      "Vision Rune",
+      "Lesser Vision Rune",
+      "Greater Vision Rune",
+      "Perfect Vision Rune",
+      "Rune of Acrobatics",
+      "Legacy of A Worthy Foe"
     ]
   },
   "html_generation": {

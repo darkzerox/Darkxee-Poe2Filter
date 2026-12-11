@@ -25,6 +25,7 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 try:
     import merge_file
+    from update_market_filter import update_market_filter
     from build_css import filter_to_css
     from build_html import write_html_to_file
 except ImportError as e:
@@ -462,7 +463,9 @@ Examples:
                        help='Only validate filter files, do not build')
     parser.add_argument('--verbose', '-v', action='store_true',
                        help='Enable verbose output')
-    
+    parser.add_argument('--skip-market', action='store_true',
+                       help='Do not refresh market_value.filter from poe.ninja')
+
     args = parser.parse_args()
     
     # Print banner
@@ -473,7 +476,11 @@ Examples:
     # Prepare directories and clean up
     print_step("Preparation", "Setting up output directories and cleaning up")
     prepare_directories()
-    
+
+    if not args.skip_market and not args.validate_only:
+        print_step("Market Prices", "Refreshing market_value.filter from poe.ninja")
+        update_market_filter()
+
     # Validate filter files
     print_step("Validation", "Checking filter files")
     all_files = list(set(MAIN_GROUP + BREACH_GROUP + TEMPLE_GROUP + DONT_RARE_GROUP))  # Remove duplicates
