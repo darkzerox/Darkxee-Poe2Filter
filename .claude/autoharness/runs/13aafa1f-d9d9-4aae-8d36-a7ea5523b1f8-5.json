@@ -1,0 +1,12 @@
+{
+  "run_id": "13aafa1f-d9d9-4aae-8d36-a7ea5523b1f8-5",
+  "verdicts": [
+    {
+      "action": "create",
+      "name": "plugin-upgrade-fallback-chain",
+      "ok": true,
+      "findings": [],
+      "notes": []
+    }
+  ]
+}
