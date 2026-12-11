@@ -93,6 +93,7 @@
       "support_gem.filter",
       "crafting.filter",
       "currency.filter",
+      "content/conquerors.filter",
       "content/idol.filter",
       "content/incursion.filter",
       "content/expedition.filter",
@@ -127,6 +128,7 @@
       "content/incursion.filter",
       "content/ritual_omen.filter",
       "currency.filter",
+      "content/conquerors.filter",
       "gear/rarity_unique.filter",
       "gear/rarity_rare.filter",
       "gear/rarity_magic.filter"
@@ -145,6 +147,7 @@
       "support_gem.filter",
       "crafting.filter",
       "currency.filter",
+      "content/conquerors.filter",
       "map_dont_rare.filter",
       "content/idol.filter",
       "content/incursion.filter",

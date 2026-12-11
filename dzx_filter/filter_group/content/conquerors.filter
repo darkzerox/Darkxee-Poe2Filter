@@ -1,0 +1,69 @@
+#------------------------------------------------------------------------------
+# Conquerors of Wraeclast (0.5): new league items
+#------------------------------------------------------------------------------
+# Source: https://pathofexile2.com/news/1420 (Item Filter Information)
+# Tiers below are provisional, based on name progression only (no market data
+# yet). Re-tier from poe2scout once the economy settles.
+
+#--------------------------------
+# Coin (new item class)
+#--------------------------------
+Show
+  Class == "Coin"
+  SetFontSize 45
+  SetTextColor 232 231 171
+  SetBorderColor 232 37 97
+  SetBackgroundColor 232 37 97
+  PlayEffect Red
+  MinimapIcon 0 Red Star
+  CustomAlertSound "dzx_filter/soundeffect/type-01/special_currency.mp3" 100
+
+#--------------------------------
+# Tier S: Bloodvials, Mark of Silas, Raw Bloodstone
+#--------------------------------
+Show
+  BaseType == "Bloodvial of Komaki" "Bloodvial of Eldra" "Bloodvial of Rithva" "Bloodvial of Sevira" "Mark of Silas" "Raw Bloodstone"
+  SetFontSize 45
+  SetTextColor 232 231 171
+  SetBorderColor 232 37 97
+  SetBackgroundColor 232 37 97
+  PlayEffect Red
+  MinimapIcon 0 Red Star
+  CustomAlertSound "dzx_filter/soundeffect/type-01/special_currency.mp3" 100
+
+#--------------------------------
+# Tier A: top-grade materials
+#--------------------------------
+Show
+  BaseType == "Sovereign Iron" "Undying Hide" "Eternal Gold"
+  SetFontSize 42
+  SetTextColor 13 228 217
+  SetBorderColor 42 250 233
+  SetBackgroundColor 5 46 84
+  PlayEffect Blue
+  MinimapIcon 0 Blue Star
+  CustomAlertSound "dzx_filter/soundeffect/type-01/currency.mp3" 100
+
+#--------------------------------
+# Tier B: mid-grade materials
+#--------------------------------
+Show
+  BaseType == "Sanguine Iron" "Incurable Hide" "Auric Gold" "Crimson Silver"
+  SetFontSize 38
+  SetTextColor 13 228 217
+  SetBorderColor 42 250 233
+  SetBackgroundColor 5 46 84
+  PlayEffect Blue Temp
+  MinimapIcon 1 Blue Circle
+  CustomAlertSound "dzx_filter/soundeffect/type-01/currency.mp3" 100
+
+#--------------------------------
+# Tier C: base materials
+#--------------------------------
+Show
+  BaseType == "Crimson Iron" "Crimson Copper" "Scarlet Hide" "Crimson Leather" "Vermilion Gold"
+  SetFontSize 34
+  SetTextColor 13 228 217
+  SetBorderColor 13 228 217 120
+  SetBackgroundColor 5 46 84 200
+  MinimapIcon 2 Blue Circle

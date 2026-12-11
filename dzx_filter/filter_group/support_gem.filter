@@ -52,12 +52,12 @@ Show
 #--------------------------------
 # Tier C: 1-8 Divine
 #--------------------------------
-# Brutus' Brain 5d | Tecrod's Revenge 5d | Ixchel's Torment 5d | Olroth's Hubris 5d
+# Tecrod's Revenge 5d | Ixchel's Torment 5d | Olroth's Hubris 5d
 # Trickster's Shard 4d | Zerphi's Infamy 3d | Seraph's Heart 3d
 # Atziri's Impatience 2d | Her Declaration 2d | Esh's Prowess 2d
 # Sione's Temper 2d | Khatal's Rejuvenation 2d | Atalui's Bloodletting 1d
 Show
-  BaseType "Brutus' Brain" "Tecrod's Revenge" "Ixchel's Torment" "Olroth's Hubris" "Trickster's Shard" "Zerphi's Infamy" "Seraph's Heart" "Atziri's Impatience" "Her Declaration" "Esh's Prowess" "Sione's Temper" "Khatal's Rejuvenation" "Atalui's Bloodletting"
+  BaseType "Tecrod's Revenge" "Ixchel's Torment" "Olroth's Hubris" "Trickster's Shard" "Zerphi's Infamy" "Seraph's Heart" "Atziri's Impatience" "Her Declaration" "Esh's Prowess" "Sione's Temper" "Khatal's Rejuvenation" "Atalui's Bloodletting"
   SetFontSize 40
   SetTextColor 218 145 255
   SetBorderColor 0 0 0

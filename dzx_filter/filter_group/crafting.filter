@@ -20,7 +20,7 @@ Show
 Show
 	ItemLevel >= 81
 	Sockets == 2
-  Class "Wands" "Sceptres" "Helmets" "Gloves" "Boots" "Shields" "One Hand Mace" "Focus" "Bucklers" "Spears"
+  Class "Wands" "Sceptres" "Helmets" "Gloves" "Boots" "Shields" "One Hand Mace" "Focus" "Bucklers" "Targes" "One Hand Swords" "Daggers" "Spears"
 	SetFontSize 45
 	SetTextColor 255 140 0
 	SetBackgroundColor 50 0 0 200

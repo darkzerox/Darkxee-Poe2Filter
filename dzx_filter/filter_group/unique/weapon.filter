@@ -92,7 +92,7 @@ Show
 #--------------------------------
 Show
   Rarity Unique
-  Class "One Hand Maces" "Two Hand Maces" "One Hand Swords" "Two Hand Swords" "One Hand Axes" "Two Hand Axes" "Bows" "Crossbows" "Staves" "Quarterstaves" "Wands" "Sceptres" "Spears" "Flails"
+  Class "One Hand Maces" "Two Hand Maces" "One Hand Swords" "Two Hand Swords" "One Hand Axes" "Two Hand Axes" "Bows" "Crossbows" "Staves" "Quarterstaves" "Wands" "Sceptres" "Spears" "Flails" "Daggers" "Traps"
   SetFontSize 40
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255

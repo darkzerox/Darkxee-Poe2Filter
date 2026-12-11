@@ -40,7 +40,7 @@ Hide
   ItemLevel <= 83
   AreaLevel >= 79
   Height > 1
-  Class "Quarterstaves" "Two Hand Maces" "Bows" "Crossbows" "Staves" "Body Armours" "Wands" "Sceptres" "Helmets" "Gloves" "Boots" "Shields" "One Hand Mace" "Focus" "Bucklers" "Spears"
+  Class "Quarterstaves" "Two Hand Maces" "Bows" "Crossbows" "Staves" "Body Armours" "Wands" "Sceptres" "Helmets" "Gloves" "Boots" "Shields" "One Hand Mace" "Focus" "Bucklers" "Targes" "One Hand Swords" "Two Hand Swords" "Daggers" "Traps" "Spears"
   PlayEffect Brown Temp
   MinimapIcon 1 Brown Star
   SetFontSize 35

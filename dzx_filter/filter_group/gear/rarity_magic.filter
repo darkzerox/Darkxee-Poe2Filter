@@ -7,7 +7,7 @@ Show
   Rarity >= Magic
   ItemLevel >= 81
   UnidentifiedItemTier >= 5
-  Class "Body Armour" "Boots" "Gloves" "Helmets" "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Shields" "Staves" "Two Hand Maces" "Wands" "Bucklers" "spears" "Talismans"
+  Class "Body Armour" "Boots" "Gloves" "Helmets" "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Shields" "Staves" "Two Hand Maces" "Wands" "Bucklers" "Targes" "One Hand Swords" "Two Hand Swords" "Daggers" "Traps" "spears" "Talismans"
   SetTextColor 101 103 222
   SetBackgroundColor 0 0 0
   SetFontSize 40
@@ -29,7 +29,7 @@ Hide
   Sockets == 0
   Quality == 0
   AreaLevel >= 50
-  Class "Body Armour" "Boots" "Gloves" "Helmets" "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Shields" "Staves" "Two Hand Maces" "Wands" "Bucklers" "spears" "Talismans"
+  Class "Body Armour" "Boots" "Gloves" "Helmets" "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Shields" "Staves" "Two Hand Maces" "Wands" "Bucklers" "Targes" "One Hand Swords" "Two Hand Swords" "Daggers" "Traps" "spears" "Talismans"
   SetTextColor 255 255 255
   SetBackgroundColor 0 0 0
   SetFontSize 32
@@ -39,7 +39,7 @@ Hide
   Sockets == 0
   Quality == 0
   AreaLevel >= 50
-  Class "Body Armour" "Boots" "Gloves" "Helmets" "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Shields" "Staves" "Two Hand Maces" "Wands" "Bucklers" "spears" "Talismans"
+  Class "Body Armour" "Boots" "Gloves" "Helmets" "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Shields" "Staves" "Two Hand Maces" "Wands" "Bucklers" "Targes" "One Hand Swords" "Two Hand Swords" "Daggers" "Traps" "spears" "Talismans"
   SetTextColor 62 140 242
   SetBackgroundColor 0 0 0
   SetFontSize 32
@@ -48,7 +48,7 @@ Hide
 Show
   Rarity >= Magic
   Quality > 0
-  Class "Body Armour" "Boots" "Gloves" "Helmets" "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Shields" "Staves" "Two Hand Maces" "Wands" "Bucklers" "spears" "Talismans"
+  Class "Body Armour" "Boots" "Gloves" "Helmets" "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Shields" "Staves" "Two Hand Maces" "Wands" "Bucklers" "Targes" "One Hand Swords" "Two Hand Swords" "Daggers" "Traps" "spears" "Talismans"
   SetTextColor 101 103 222
   SetBackgroundColor 0 0 0 204
   SetFontSize 32

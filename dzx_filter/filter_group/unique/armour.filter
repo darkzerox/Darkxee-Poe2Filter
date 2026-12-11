@@ -107,7 +107,7 @@ Show
 #--------------------------------
 Show
   Rarity Unique
-  Class "Body Armours" "Helmets" "Gloves" "Boots" "Quivers" "Shields"
+  Class "Body Armours" "Helmets" "Gloves" "Boots" "Quivers" "Shields" "Targes"
   SetFontSize 40
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255
