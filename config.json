@@ -1,7 +1,7 @@
 {
   "project": {
     "name": "DZX Filter POE2",
-    "version": "0.5.14",
+    "version": "1.0.0",
     "description": "Advanced Item Filter for Path of Exile 2",
     "author": "Darkxee",
     "repository": "https://github.com/darkzerox/Darkxee-Poe2Filter",
@@ -111,9 +111,6 @@
       "gear/ring.filter",
       "gear/flasks.filter",
       "gear/charms.filter",
-      "gear/rarity_unique.filter",
-      "gear/rarity_rare.filter",
-      "gear/rarity_magic.filter",
       "unique/olroths_legacy.filter",
       "unique/accessory.filter",
       "unique/armour.filter",
@@ -122,6 +119,9 @@
       "unique/map.filter",
       "unique/weapon.filter",
       "unique/sanctum.filter",
+      "gear/rarity_unique.filter",
+      "gear/rarity_rare.filter",
+      "gear/rarity_magic.filter",
       "salvage.filter"
     ],
     "TEMPLE_GROUP": [
@@ -168,9 +168,6 @@
       "gear/ring.filter",
       "gear/flasks.filter",
       "gear/charms.filter",
-      "gear/rarity_unique.filter",
-      "gear/rarity_rare.filter",
-      "gear/rarity_magic.filter",
       "unique/olroths_legacy.filter",
       "unique/accessory.filter",
       "unique/armour.filter",
@@ -179,6 +176,9 @@
       "unique/map.filter",
       "unique/weapon.filter",
       "unique/sanctum.filter",
+      "gear/rarity_unique.filter",
+      "gear/rarity_rare.filter",
+      "gear/rarity_magic.filter",
       "salvage.filter"
     ]
   },

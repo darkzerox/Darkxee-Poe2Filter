@@ -26,7 +26,7 @@ Show
 # Horror's Flight 32d | Sine Aequo 19d | Hateforge 14d | Cadiro's Gambit 12d | Hyrri's Ire 11d
 Show
   Rarity Unique
-  BaseType "Engraved Bracers" "Grand Manchettes" "Moulded Mitts" "Primed Quiver" "Armoured Vest"
+  BaseType "Engraved Bracers" "Grand Manchettes" "Moulded Mitts" "Primed Quiver"  
   SetFontSize 43
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -43,7 +43,7 @@ Show
 # Sandstorm Visage 3.03d | Alpha's Howl 2.65d | Morior Invictus 2d
 Show
   Rarity Unique
-  BaseType "Fine Bracers" "Ornate Gauntlets" "Garment" "Chain Tiara" "Armoured Cap" "Grand Regalia"
+  BaseType "Fine Bracers" "Ornate Gauntlets" "Garment" "Chain Tiara"   "Grand Regalia"
   SetFontSize 40
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255

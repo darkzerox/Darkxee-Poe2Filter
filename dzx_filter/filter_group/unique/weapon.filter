@@ -60,7 +60,7 @@ Show
 # Skysliver 13ex | The Last Lament 10ex | Collapsing Horizon 10ex | Atziri's Rule 10ex
 Show
   Rarity Unique
-  BaseType "Siphoning Wand" "Warding Quarterstaff" "Helix Spear" "Spiked Club" "Winged Spear" "Desolate Crossbow" "Wyrm Quarterstaff" "Reflecting Staff"
+  BaseType "Siphoning Wand" "Warding Quarterstaff" "Helix Spear" "Spiked Club" "Winged Spear" "Desolate Crossbow"   "Reflecting Staff"
   SetFontSize 40
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255

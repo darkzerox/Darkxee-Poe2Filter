@@ -48,7 +48,7 @@ Show
 # Tier B: mid-grade materials
 #--------------------------------
 Show
-  BaseType == "Sanguine Iron" "Incurable Hide" "Auric Gold" "Crimson Silver"
+  BaseType == "Sanguine Iron" "Incurable Hide" "Auric Gold" "Sanguar Oil"
   SetFontSize 38
   SetTextColor 13 228 217
   SetBorderColor 42 250 233
@@ -61,7 +61,7 @@ Show
 # Tier C: base materials
 #--------------------------------
 Show
-  BaseType == "Crimson Iron" "Crimson Copper" "Scarlet Hide" "Crimson Leather" "Vermilion Gold"
+  BaseType == "Crimson Iron" "Sanguar Resin" "Scarlet Hide" "Sanguar Thread" "Vermilion Gold"
   SetFontSize 34
   SetTextColor 13 228 217
   SetBorderColor 13 228 217 120

@@ -6,7 +6,7 @@
 # T1
 Show
   Rarity Unique
-	BaseType == "Abyss Tablet" "Armoured Cap" "Emerald" "Golden Charm" "Grand Spear" "Incense Relic" "Ornate Gauntlets" "Primed Quiver" "Ring" "Ruby" "Runic Fork" "Sacred Focus" "Sacrificial Regalia" "Sapphire" "Shrine Sceptre" "Time-Lost Diamond" "Unset Ring" "Vase Relic" "Heavy Belt" "Irradiated Tablet" "Utility Belt"
+	BaseType == "Abyss Tablet"  "Emerald" "Golden Charm" "Grand Spear" "Incense Relic" "Ornate Gauntlets" "Primed Quiver" "Ring" "Ruby" "Runic Fork" "Sacred Focus" "Sacrificial Regalia" "Sapphire" "Shrine Sceptre" "Time-Lost Diamond" "Unset Ring" "Vase Relic" "Heavy Belt" "Irradiated Tablet" "Utility Belt"
 	SetFontSize 45
   SetTextColor 238 238 238
   SetBorderColor 53 23 13 255
