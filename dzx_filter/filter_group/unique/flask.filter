@@ -1,16 +1,17 @@
 #------------------------------------------------------------------------------
 # Unique Flasks & Charms (ขวดและเครื่องราง Unique)
 #------------------------------------------------------------------------------
-# จัดลำดับตามราคาตลาด ที่มา: poe2scout.com/poe2/runes/economy/uniques/flask
-# อัปเดต 2026-06 (18 รายการ ครบทั้งหมด)
+# Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
+# 1 Divine = 355 Exalted. Regenerate: python script/update_unique_filter.py
+# Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
-# Tier S: 15+ Divine
+# Tier S: 50.0+ Divine
 #--------------------------------
-# Olroth's Resolve 37.37d | Rite of Passage 17.32d
+# Rite of Passage 161.3d
 Show
   Rarity Unique
-  BaseType "Ultimate Life Flask" "Golden Charm"
+  BaseType == "Golden Charm"
   SetFontSize 45
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -21,12 +22,12 @@ Show
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
 
 #--------------------------------
-# Tier A: 1-10 Divine
+# Tier B: 1.0+ Divine
 #--------------------------------
-# Melting Maelstrom 5.34d | The Fall of the Axe 4.78d | Lavianga's Spirits 1.59d
+# Cradle of Blood 1.5d | The Fall of the Axe 1.0d
 Show
   Rarity Unique
-  BaseType "Ultimate Mana Flask" "Silver Charm" "Gargantuan Mana Flask"
+  BaseType == "Anemic Flask" "Silver Charm"
   SetFontSize 40
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -37,12 +38,28 @@ Show
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
 
 #--------------------------------
-# Tier B: 2-30 Exalted
+# Tier C: 0.25+ Divine
 #--------------------------------
-# Nascent Hope 25ex | For Utopia 8.63ex | Uhtred's Chalice 5.49ex | Forsaken Bangle 2ex
+# Lavianga's Spirits 350ex | For Utopia 162ex
 Show
   Rarity Unique
-  BaseType "Thawing Charm" "Stone Charm" "Transcendent Mana Flask" "Amethyst Charm"
+  BaseType == "Gargantuan Mana Flask" "Stone Charm"
+  SetFontSize 40
+  SetTextColor 175 96 37 255
+  SetBorderColor 175 96 37 255
+  SetBackgroundColor 53 13 13 255
+  PlayAlertSound 3 200
+  PlayEffect Red Temp
+  MinimapIcon 1 Brown Star
+  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
+
+#--------------------------------
+# Tier D: 0.08+ Divine
+#--------------------------------
+# Uhtred's Chalice 73ex | Nascent Hope 29ex
+Show
+  Rarity Unique
+  BaseType == "Thawing Charm" "Transcendent Mana Flask"
   SetFontSize 38
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255
@@ -51,19 +68,3 @@ Show
   PlayEffect Brown Temp
   MinimapIcon 1 Brown Star
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
-
-#--------------------------------
-# Fallback: Unique Flasks/Charms ทั้งหมด
-#--------------------------------
-Show
-  Rarity Unique
-  Class "Flasks" "Charms"
-  SetFontSize 40
-  SetTextColor 175 96 37 255
-  SetBorderColor 175 96 37 255
-  SetBackgroundColor 53 13 13 255
-  PlayAlertSound 3 0
-  PlayEffect Brown Temp
-  MinimapIcon 1 Brown Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
-

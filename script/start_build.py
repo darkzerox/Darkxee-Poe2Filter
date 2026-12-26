@@ -26,6 +26,7 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 try:
     import merge_file
     from update_market_filter import update_market_filter
+    from update_unique_filter import update_unique_filter
     from build_css import filter_to_css
     from build_html import write_html_to_file
 except ImportError as e:
@@ -464,7 +465,7 @@ Examples:
     parser.add_argument('--verbose', '-v', action='store_true',
                        help='Enable verbose output')
     parser.add_argument('--skip-market', action='store_true',
-                       help='Do not refresh market_value.filter from poe.ninja')
+                       help='Do not refresh market_value.filter and unique/*.filter prices')
 
     args = parser.parse_args()
     
@@ -480,6 +481,8 @@ Examples:
     if not args.skip_market and not args.validate_only:
         print_step("Market Prices", "Refreshing market_value.filter from poe.ninja")
         update_market_filter()
+        print_step("Unique Prices", "Refreshing unique/*.filter from poe2scout")
+        update_unique_filter()
 
     # Validate filter files
     print_step("Validation", "Checking filter files")

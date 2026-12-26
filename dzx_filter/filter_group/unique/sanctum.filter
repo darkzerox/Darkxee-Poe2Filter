@@ -1,16 +1,17 @@
 #------------------------------------------------------------------------------
 # Unique Sanctum Research (ของ Sanctum Unique)
 #------------------------------------------------------------------------------
-# จัดลำดับตามราคาตลาด ที่มา: poe2scout.com/poe2/runes/economy/uniques/sanctum
-# อัปเดต 2026-06 (5 รายการ ครบทั้งหมด)
+# Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
+# 1 Divine = 355 Exalted. Regenerate: python script/update_unique_filter.py
+# Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
-# Tier S: 100+ Divine
+# Tier S: 50.0+ Divine
 #--------------------------------
-# The Last Flame 190.08d
+# The Last Flame 2278.4d
 Show
   Rarity Unique
-  BaseType "Incense Relic"
+  BaseType == "Incense Relic"
   SetFontSize 45
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -21,32 +22,17 @@ Show
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
 
 #--------------------------------
-# Tier B: 20-30 Exalted
+# Tier B: 1.0+ Divine
 #--------------------------------
-# The Desperate Alliance 26ex
+# The Desperate Alliance 2.8d
 Show
   Rarity Unique
-  BaseType "Vase Relic"
+  BaseType == "Vase Relic"
   SetFontSize 40
-  SetTextColor 175 96 37 255
-  SetBorderColor 175 96 37 255
-  SetBackgroundColor 53 13 13 255
-  PlayAlertSound 3 200
-  PlayEffect Red Temp
-  MinimapIcon 1 Brown Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
-
-#--------------------------------
-# Fallback: Sanctum Relics ทั้งหมด (~1ex + ใหม่ในอนาคต)
-#--------------------------------
-Show
-  Rarity Unique
-  Class "Relics"
-  SetFontSize 40
-  SetTextColor 175 96 37 255
-  SetBorderColor 175 96 37 255
-  SetBackgroundColor 53 13 13 255
-  PlayAlertSound 3 0
-  PlayEffect Brown Temp
-  MinimapIcon 1 Brown Star
+  SetTextColor 238 238 238
+  SetBorderColor 53 13 13 255
+  SetBackgroundColor 216 64 64
+  PlayAlertSound 6 200
+  PlayEffect Red
+  MinimapIcon 0 Red Star
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100

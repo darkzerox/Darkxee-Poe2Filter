@@ -1,0 +1,9 @@
+#------------------------------------------------------------------------------
+# Hide Unpriced Uniques (ซ่อน unique ที่ไม่มีราคา, dont-rare variant)
+#------------------------------------------------------------------------------
+# Placed after the auto-generated unique/*.filter tiers: every unique that did not
+# reach a price tier (below Tier D in config.json "unique_value") is hidden.
+
+Hide
+  Rarity Unique
+  SetFontSize 18

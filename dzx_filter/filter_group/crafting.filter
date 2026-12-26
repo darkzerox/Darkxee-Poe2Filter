@@ -1,5 +1,7 @@
 # --------------------------------
 # Crafting - Complete TFT Market Data (2024)
+# Normal bases re-checked on the trade API 2026-12-26: bases selling at 1ex (median of
+# the 10 cheapest ilvl81+ listings) or not listed at all were removed.
 # All crafting items from TFT market data
 # --------------------------------
 
@@ -7,6 +9,7 @@
 Show
 	ItemLevel >= 81
 	Sockets == 3
+	Rarity < Unique
   Class "Quarterstaves" "Two Hand Maces" "Bows" "Crossbows" "Staves" "Body Armours" 
 	SetFontSize 45
 	SetTextColor 255 140 0
@@ -20,6 +23,7 @@ Show
 Show
 	ItemLevel >= 81
 	Sockets == 2
+	Rarity < Unique
   Class "Wands" "Sceptres" "Helmets" "Gloves" "Boots" "Shields" "One Hand Mace" "Focus" "Bucklers" "Targes" "One Hand Swords" "Daggers" "Spears"
 	SetFontSize 45
 	SetTextColor 255 140 0
@@ -33,7 +37,7 @@ Show
 Show  
 	ItemLevel >= 81
 	Rarity Normal 
-	BaseType ==  "Gemini Bow" "Obliterator Bow" "Primed Quiver" "Volant Quiver" "Visceral Quiver" "Heavy Belt" "Attuned Wand" "Siphoning Wand" "Acrid Wand" "Dueling Wand" "Galvanic Wand" "Rattling Sceptre" "Forked Spear" "Falconer's Jacket" "Sleek Jacket" "Dragonscale Boots" "Sandsworn Sandals" "Quickslip Shoes"  "Vile Robe" "Jade Tiara" "Slipstrike Vest" "Freebooter Cap" "Ancestral Tiara" "Kamasan Tiara" "Polished Bracers" "Trapper Hood" "Rambler Jacket" "Secured Wraps" "Daggerfoot Shoes"
+	BaseType ==  "Gemini Bow" "Volant Quiver" "Visceral Quiver" "Heavy Belt" "Attuned Wand" "Siphoning Wand" "Dueling Wand" "Rattling Sceptre" "Forked Spear" "Sleek Jacket" "Dragonscale Boots" "Sandsworn Sandals" "Quickslip Shoes" "Vile Robe" "Jade Tiara" "Slipstrike Vest" "Ancestral Tiara" "Kamasan Tiara" "Polished Bracers" "Secured Wraps" "Daggerfoot Shoes"
 	SetFontSize 40
 	SetTextColor 255 0 0
 	SetBackgroundColor 50 0 0 200
@@ -45,7 +49,7 @@ Show
 Show  
 	ItemLevel == 80
 	Rarity Normal 
-	BaseType ==  "Gemini Bow" "Obliterator Bow" "Volant Quiver" "Visceral Quiver" "Heavy Belt" "Attuned Wand" "Siphoning Wand" "Acrid Wand" "Dueling Wand" "Galvanic Wand" "Rattling Sceptre" "Forked Spear"  "Sleek Jacket"   "Sandsworn Sandals" "Vile Robe" "Jade Tiara"  "Ancestral Tiara" "Secured Wraps"
+	BaseType ==  "Gemini Bow" "Volant Quiver" "Visceral Quiver" "Heavy Belt" "Attuned Wand" "Siphoning Wand" "Dueling Wand" "Rattling Sceptre" "Forked Spear" "Sleek Jacket" "Sandsworn Sandals" "Vile Robe" "Jade Tiara" "Ancestral Tiara" "Secured Wraps"
 	SetFontSize 35
 	SetTextColor 255 0 0
 	SetBackgroundColor 50 0 0 200

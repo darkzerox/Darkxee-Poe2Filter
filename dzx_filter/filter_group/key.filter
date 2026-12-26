@@ -33,6 +33,7 @@ Show
   SetFontSize 42
 
 Show
+  Rarity < Unique
   Class "Tablet"
   SetTextColor 251 168 101 255
   SetBorderColor 255 0 0 255

@@ -1,17 +1,18 @@
 #------------------------------------------------------------------------------
 # Unique Maps / Precursor Tablets (แผนที่ Unique)
 #------------------------------------------------------------------------------
-# จัดลำดับตามราคาตลาด ที่มา: poe2scout.com/poe2/runes/economy/uniques/map
-# อัปเดต 2026-06 (9 รายการ ครบทั้งหมด)
+# Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
+# 1 Divine = 355 Exalted. Regenerate: python script/update_unique_filter.py
+# Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
-# Tier A: 1+ Divine
+# Tier B: 1.0+ Divine
 #--------------------------------
-# Visions of Paradise 6.27d | The Grand Project 4.42d
+# Anoint in Blood 4.7d
 Show
   Rarity Unique
-  BaseType "Irradiated Tablet"
-  SetFontSize 45
+  BaseType == "Irradiated Tablet"
+  SetFontSize 40
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
   SetBackgroundColor 216 64 64
@@ -21,12 +22,12 @@ Show
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
 
 #--------------------------------
-# Tier B: 30-50 Exalted
+# Tier C: 0.25+ Divine
 #--------------------------------
-# Unforeseen Consequences 49ex | Cruel Hegemony 30ex
+# Unforeseen Consequences 177ex
 Show
   Rarity Unique
-  BaseType "Abyss Tablet" "Overseer Tablet"
+  BaseType == "Abyss Tablet"
   SetFontSize 40
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255
@@ -37,32 +38,17 @@ Show
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
 
 #--------------------------------
-# Tier C: 1-10 Exalted
+# Tier D: 0.08+ Divine
 #--------------------------------
-# Freedom of Faith 7ex | Season of the Hunt 2.15ex | Wraeclast Besieged 1.44ex | Mastered Domain 1.1ex
+# Freedom of Faith 53ex
 Show
   Rarity Unique
-  BaseType "Ritual Tablet" "Overseer Tablet" "Breach Tablet" "Irradiated Tablet"
+  BaseType == "Ritual Tablet"
   SetFontSize 38
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255
   SetBackgroundColor 53 13 13 255
-  PlayAlertSound 3 100
-  PlayEffect Brown Temp
-  MinimapIcon 1 Brown Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
-
-#--------------------------------
-# Fallback: Unique Maps/Tablets ทั้งหมด
-#--------------------------------
-Show
-  Rarity Unique
-  Class "Tablet"
-  SetFontSize 40
-  SetTextColor 175 96 37 255
-  SetBorderColor 175 96 37 255
-  SetBackgroundColor 53 13 13 255
-  PlayAlertSound 3 0
+  PlayAlertSound 3 200
   PlayEffect Brown Temp
   MinimapIcon 1 Brown Star
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100

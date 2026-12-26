@@ -53,6 +53,7 @@ Hide
 # ตัวหนังสือสีเขียวตองอ่อน ขอบเขียวตองอ่อน พื้นหลังเขียวเข้ม (SetBackgroundColor 49 81 30) ขนาดอักษร 32
 # แสงสีเขียว (PlayEffect Green) และไอคอนดาวสีเขียวบนแผนที่ย่อ (MinimapIcon 1 Green Star)
 Show
+  Rarity < Unique
   Class == "Charms"
   Quality >= 18
   ItemLevel >= 82

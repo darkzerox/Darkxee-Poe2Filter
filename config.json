@@ -119,6 +119,7 @@
       "unique/map.filter",
       "unique/weapon.filter",
       "unique/sanctum.filter",
+      "unique/fallback.filter",
       "gear/rarity_unique.filter",
       "gear/rarity_rare.filter",
       "gear/rarity_magic.filter",
@@ -176,7 +177,7 @@
       "unique/map.filter",
       "unique/weapon.filter",
       "unique/sanctum.filter",
-      "gear/rarity_unique.filter",
+      "unique/hide_unpriced.filter",
       "gear/rarity_rare.filter",
       "gear/rarity_magic.filter",
       "salvage.filter"
@@ -233,6 +234,19 @@
       "Rune of Acrobatics",
       "Legacy of A Worthy Foe"
     ]
+  },
+  "unique_value": {
+    "enabled": true,
+    "league": "auto",
+    "min_quantity": 5,
+    "tiers": [
+      {"name": "S", "min_divine": 50.0},
+      {"name": "A", "min_divine": 5.0},
+      {"name": "B", "min_divine": 1.0},
+      {"name": "C", "min_divine": 0.25},
+      {"name": "D", "min_divine": 0.08}
+    ],
+    "exclude": []
   },
   "html_generation": {
     "template_directory": "templates",

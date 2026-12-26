@@ -1,16 +1,17 @@
 #------------------------------------------------------------------------------
 # Unique Jewels (อัญมณี Unique)
 #------------------------------------------------------------------------------
-# จัดลำดับตามราคาตลาด ที่มา: poe2scout.com/poe2/runes/economy/uniques/jewel
-# อัปเดต 2026-06 (12 รายการ ครบทั้งหมด)
+# Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
+# 1 Divine = 355 Exalted. Regenerate: python script/update_unique_filter.py
+# Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
-# Tier S: 100+ Divine
+# Tier S: 50.0+ Divine
 #--------------------------------
-# The Adorned 160.13d
+# Voices 404.5d
 Show
   Rarity Unique
-  BaseType "Diamond"
+  BaseType == "Sapphire"
   SetFontSize 45
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -21,12 +22,12 @@ Show
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
 
 #--------------------------------
-# Tier A: 10-25 Divine
+# Tier A: 5.0+ Divine
 #--------------------------------
-# Controlled Metamorphosis 21.36d | Split Personality 17.47d | Heroic Tragedy 10.68d
+# Pale Sovereign's Demand 6.4d | Split Personality 6.4d
 Show
   Rarity Unique
-  BaseType "Diamond" "Ruby" "Timeless Jewel"
+  BaseType == "Diamond" "Ruby"
   SetFontSize 43
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -37,12 +38,12 @@ Show
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
 
 #--------------------------------
-# Tier B: 1-5 Divine
+# Tier B: 1.0+ Divine
 #--------------------------------
-# Flesh Crucible 3.68d | Against the Darkness 3.2d
+# Against the Darkness 2.9d
 Show
   Rarity Unique
-  BaseType "Diamond" "Time-Lost Diamond"
+  BaseType == "Time-Lost Diamond"
   SetFontSize 40
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -53,48 +54,17 @@ Show
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
 
 #--------------------------------
-# Tier C: 30-65 Exalted
+# Tier C: 0.25+ Divine
 #--------------------------------
-# Megalomaniac 60.37ex | Heart of the Well 50ex | Undying Hate 38ex
+# Undying Hate 300ex
 Show
   Rarity Unique
-  BaseType "Diamond" "Diamond" "Timeless Jewel"
+  BaseType == "Timeless Jewel"
   SetFontSize 40
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255
   SetBackgroundColor 53 13 13 255
   PlayAlertSound 3 200
   PlayEffect Red Temp
-  MinimapIcon 1 Brown Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
-
-#--------------------------------
-# Tier D: 5-30 Exalted
-#--------------------------------
-# Grand Spectrum 20ex | From Nothing 10ex
-Show
-  Rarity Unique
-  BaseType "Sapphire" "Diamond"
-  SetFontSize 38
-  SetTextColor 175 96 37 255
-  SetBorderColor 175 96 37 255
-  SetBackgroundColor 53 13 13 255
-  PlayAlertSound 3 100
-  PlayEffect Brown Temp
-  MinimapIcon 1 Brown Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
-
-#--------------------------------
-# Fallback: Unique Jewels ทั้งหมด
-#--------------------------------
-Show
-  Rarity Unique
-  Class "Jewels"
-  SetFontSize 40
-  SetTextColor 175 96 37 255
-  SetBorderColor 175 96 37 255
-  SetBackgroundColor 53 13 13 255
-  PlayAlertSound 3 0
-  PlayEffect Brown Temp
   MinimapIcon 1 Brown Star
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100

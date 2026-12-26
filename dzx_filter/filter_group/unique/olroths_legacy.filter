@@ -1,10 +1,12 @@
 #------------------------------------------------------------------------------
 # Olroth's Legacy Unique Items group
 #------------------------------------------------------------------------------
+# Checked against poe2scout 2026-12-26: kept bases whose unique sells for 2-29ex.
+# 1ex (floor price) bases removed; 30ex+ bases are left to the unique price tiers.
 
 Show
   Rarity Unique
-  BaseType == "Aberrant Sledge" "Acrid Wand" "Ashen Staff" "Attuned Wand" "Blacksteel Tower Shield" "Blazon Crest Shield" "Brimmed Helm" "Changeling Talisman" "Cowled Helm" "Crucible Tower Shield" "Doubled Gauntlets" "Elite Greathelm" "Felled Greatclub" "Full Plate" "Fur Plate" "Gothic Quarterstaff" "Guarded Helm" "Hunter Hood" "Iron Cuirass" "Ironhead Spear" "Kalguuran Forgehammer" "Laced Boots" "Leather Buckler" "Leather Vest" "Leatherbound Hood" "Lizardscale Boots" "Mail Sabatons" "Oak Greathammer" "Painted Tower Shield" "Pathfinder Coat" "Plated Buckler" "Quilted Vest" "Revered Vestments" "Rhoahide Coat" "Rough Greaves" "Rusted Cuirass" "Rusted Greathelm" "Shielded Helm" "Shortbow" "Sigil Crest Shield" "Siphoning Wand" "Soldier Greathelm" "Sombre Gloves" "Spiked Club" "Spiritbone Crown" "Splintered Tower Shield" "Stacked Sabatons" "Studded Greatclub" "Suede Bracers" "Torment Club" "Trimmed Greaves" "Twig Circlet" "Vagabond Armour" "Warden Bow" "Wooden Club" "Wrapped Quarterstaff" "Wrapped Sandals"
+  BaseType == "Brimmed Helm" "Doubled Gauntlets" "Fur Plate" "Hunter Hood" "Oak Greathammer" "Shortbow" "Siphoning Wand" "Sombre Gloves" "Spiked Club" "Trimmed Greaves"
   SetFontSize 34
   SetTextColor 238 238 238
   SetBorderColor 174 91 8 255
