@@ -2,13 +2,13 @@
 # Unique Weapons (อาวุธ Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 355 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 370 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Runeseeker's Call 280.1d | INCOMPLETE 182.9d
+# Runeseeker's Call 276.0d | INCOMPLETE 94.8d
 Show
   Rarity Unique
   BaseType == "Dull Hatchet" "Runic Fork"
@@ -24,10 +24,10 @@ Show
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# Belmund's Bane 3.8d | Makoto 2.8d | Agnar 1.9d | Twisted Empyrean 1.9d | Benevolence 1.5d
+# Makoto 4.0d | Belmund's Bane 3.1d | Twisted Empyrean 3.0d | Agnar 2.2d
 Show
   Rarity Unique
-  BaseType == "Aberrant Sledge" "Commander Sword" "Cursed Blade" "Vampiric Longsword" "Winged Dagger"
+  BaseType == "Aberrant Sledge" "Cursed Blade" "Vampiric Longsword" "Winged Dagger"
   SetFontSize 40
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -40,10 +40,10 @@ Show
 #--------------------------------
 # Tier C: 0.25+ Divine
 #--------------------------------
-# Doomfletch 108ex | Guiding Palm of the Heart 105ex
+# Benevolence 341ex | Sacred Flame 130ex
 Show
   Rarity Unique
-  BaseType == "Composite Bow" "Shrine Sceptre"
+  BaseType == "Commander Sword" "Shrine Sceptre"
   SetFontSize 40
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255
@@ -56,10 +56,11 @@ Show
 #--------------------------------
 # Tier D: 0.08+ Divine
 #--------------------------------
-# Sable Edge 82ex | Periphery 68ex | Brutus' Lead Sprinkler 55ex | Mjölner 40ex
+# Doomfletch 87ex | The Hammer of Faith 76ex | Sable Edge 66ex | Periphery 63ex | Brutus' Lead Sprinkler 56ex
+# Mjölner 35ex
 Show
   Rarity Unique
-  BaseType == "Covetous Blade" "Heartwood Shortbow" "Morning Star" "Torment Club"
+  BaseType == "Composite Bow" "Covetous Blade" "Giant Maul" "Heartwood Shortbow" "Morning Star" "Torment Club"
   SetFontSize 38
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255

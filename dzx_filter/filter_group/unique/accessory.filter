@@ -2,13 +2,13 @@
 # Unique Accessories (เครื่องประดับ Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 355 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 370 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Mageblood 446.4d | Headhunter 285.5d | The Gnashing Sash 217.2d | Kalandra's Touch 50.3d
+# Mageblood 537.5d | Headhunter 304.0d | The Gnashing Sash 196.7d | Kalandra's Touch 51.9d
 Show
   Rarity Unique
   BaseType == "Heavy Belt" "Ring" "Utility Belt" "Wide Belt"
@@ -24,7 +24,7 @@ Show
 #--------------------------------
 # Tier A: 5.0+ Divine
 #--------------------------------
-# Bursting Decay 7.1d
+# Bursting Decay 9.4d
 Show
   Rarity Unique
   BaseType == "Unset Ring"
@@ -40,10 +40,10 @@ Show
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# The Taming 2.8d | Astramentis 1.5d
+# The Taming 2.6d
 Show
   Rarity Unique
-  BaseType == "Prismatic Ring" "Stellar Amulet"
+  BaseType == "Prismatic Ring"
   SetFontSize 40
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -56,10 +56,10 @@ Show
 #--------------------------------
 # Tier C: 0.25+ Divine
 #--------------------------------
-# Original Sin 142ex
+# Astramentis 340ex | Original Sin 132ex | Defiance of Destiny 101ex
 Show
   Rarity Unique
-  BaseType == "Amethyst Ring"
+  BaseType == "Amethyst Ring" "Jade Amulet" "Stellar Amulet"
   SetFontSize 40
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255
@@ -72,10 +72,10 @@ Show
 #--------------------------------
 # Tier D: 0.08+ Divine
 #--------------------------------
-# Defiance of Destiny 71ex | Berek's Grip 69ex | Fireflower 42ex | Xoph's Blood 29ex
+# Berek's Grip 77ex | Dream Fragments 66ex | Andvarius 55ex | Xoph's Blood 34ex
 Show
   Rarity Unique
-  BaseType == "Amber Amulet" "Jade Amulet" "Solar Amulet" "Two-Stone Ring"
+  BaseType == "Amber Amulet" "Gold Ring" "Sapphire Ring" "Two-Stone Ring"
   SetFontSize 38
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255

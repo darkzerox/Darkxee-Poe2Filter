@@ -2,16 +2,16 @@
 # Unique Maps / Precursor Tablets (แผนที่ Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 355 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 370 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# Anoint in Blood 4.7d
+# Anoint in Blood 1.8d | Unforeseen Consequences 1.3d
 Show
   Rarity Unique
-  BaseType == "Irradiated Tablet"
+  BaseType == "Abyss Tablet" "Irradiated Tablet"
   SetFontSize 40
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -22,25 +22,9 @@ Show
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
 
 #--------------------------------
-# Tier C: 0.25+ Divine
-#--------------------------------
-# Unforeseen Consequences 177ex
-Show
-  Rarity Unique
-  BaseType == "Abyss Tablet"
-  SetFontSize 40
-  SetTextColor 175 96 37 255
-  SetBorderColor 175 96 37 255
-  SetBackgroundColor 53 13 13 255
-  PlayAlertSound 3 200
-  PlayEffect Red Temp
-  MinimapIcon 1 Brown Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
-
-#--------------------------------
 # Tier D: 0.08+ Divine
 #--------------------------------
-# Freedom of Faith 53ex
+# Freedom of Faith 52ex
 Show
   Rarity Unique
   BaseType == "Ritual Tablet"

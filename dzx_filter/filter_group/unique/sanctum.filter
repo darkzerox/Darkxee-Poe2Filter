@@ -2,13 +2,13 @@
 # Unique Sanctum Research (ของ Sanctum Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 355 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 370 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# The Last Flame 2278.4d
+# The Last Flame 2763.7d
 Show
   Rarity Unique
   BaseType == "Incense Relic"

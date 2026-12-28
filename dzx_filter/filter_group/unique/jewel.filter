@@ -2,13 +2,13 @@
 # Unique Jewels (อัญมณี Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 355 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 370 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Voices 404.5d
+# Voices 653.4d
 Show
   Rarity Unique
   BaseType == "Sapphire"
@@ -24,7 +24,7 @@ Show
 #--------------------------------
 # Tier A: 5.0+ Divine
 #--------------------------------
-# Pale Sovereign's Demand 6.4d | Split Personality 6.4d
+# Pale Sovereign's Demand 12.3d | Grand Spectrum 5.7d
 Show
   Rarity Unique
   BaseType == "Diamond" "Ruby"
@@ -40,10 +40,10 @@ Show
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# Against the Darkness 2.9d
+# Against the Darkness 1.9d | Undying Hate 1.8d
 Show
   Rarity Unique
-  BaseType == "Time-Lost Diamond"
+  BaseType == "Time-Lost Diamond" "Timeless Jewel"
   SetFontSize 40
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -51,20 +51,4 @@ Show
   PlayAlertSound 6 200
   PlayEffect Red
   MinimapIcon 0 Red Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
-
-#--------------------------------
-# Tier C: 0.25+ Divine
-#--------------------------------
-# Undying Hate 300ex
-Show
-  Rarity Unique
-  BaseType == "Timeless Jewel"
-  SetFontSize 40
-  SetTextColor 175 96 37 255
-  SetBorderColor 175 96 37 255
-  SetBackgroundColor 53 13 13 255
-  PlayAlertSound 3 200
-  PlayEffect Red Temp
-  MinimapIcon 1 Brown Star
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
