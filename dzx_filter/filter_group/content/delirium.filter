@@ -10,7 +10,7 @@
 # Concentrated Liquid Isolation 3.72d | Ancient Potent Liquid Melancholy 2.66d
 # Potent Liquid Contempt 2.3d | Concentrated Liquid Fear 1.71d | Concentrated Liquid Suffering 1.33d
 Show
-  BaseType "Concentrated Liquid Isolation" "Ancient Potent Liquid Melancholy" "Potent Liquid Contempt" "Concentrated Liquid Fear" "Concentrated Liquid Suffering"
+  BaseType == "Concentrated Liquid Isolation" "Ancient Potent Liquid Melancholy" "Potent Liquid Contempt" "Concentrated Liquid Fear" "Concentrated Liquid Suffering"
   SetFontSize 45
   SetTextColor 232 231 171
   SetBorderColor 232 37 97
@@ -47,7 +47,7 @@ Show
 # Ancient Potent Liquid Contempt 49.81ex | Ancient Concentrated Liquid Fear 39.97ex
 # Liquid Despair 30.73ex
 Show
-  BaseType "Ancient Concentrated Liquid Isolation" "Potent Liquid Ferocity" "Ancient Potent Liquid Contempt" "Ancient Concentrated Liquid Fear" "Liquid Despair"
+  BaseType == "Ancient Concentrated Liquid Isolation" "Potent Liquid Ferocity" "Ancient Potent Liquid Contempt" "Ancient Concentrated Liquid Fear" "Liquid Despair"
   SetFontSize 42
   SetTextColor 232 231 171
   SetBorderColor 255 193 48
@@ -62,7 +62,7 @@ Show
 # Ancient Potent Liquid Ferocity 26.5ex | Ancient Concentrated Liquid Suffering 22.4ex
 # Ancient Liquid Despair 14.58ex
 Show
-  BaseType "Ancient Potent Liquid Ferocity" "Ancient Concentrated Liquid Suffering" "Ancient Liquid Despair"
+  BaseType == "Ancient Potent Liquid Ferocity" "Ancient Concentrated Liquid Suffering" "Ancient Liquid Despair"
   SetFontSize 40
   SetTextColor 218 145 255
   SetBorderColor 0 0 0
@@ -77,7 +77,7 @@ Show
 # Liquid Disgust 9.75ex | Potent Liquid Melancholy 5.43ex
 # Liquid Paranoia 4.21ex | Liquid Envy 3.07ex
 Show
-  BaseType "Liquid Disgust" "Potent Liquid Melancholy" "Liquid Paranoia" "Liquid Envy"
+  BaseType == "Liquid Disgust" "Potent Liquid Melancholy" "Liquid Paranoia" "Liquid Envy"
   SetFontSize 38
   SetTextColor 255 255 255
   SetBorderColor 50 2 68
@@ -92,7 +92,7 @@ Show
 # Ancient Diluted Liquid Greed 2.75ex | Ancient Liquid Paranoia 2.34ex
 # Diluted Liquid Greed 2.34ex | Ancient Liquid Disgust 1.79ex
 Show
-  BaseType "Ancient Diluted Liquid Greed" "Ancient Liquid Paranoia" "Diluted Liquid Greed" "Ancient Liquid Disgust"
+  BaseType == "Ancient Diluted Liquid Greed" "Ancient Liquid Paranoia" "Diluted Liquid Greed" "Ancient Liquid Disgust"
   SetFontSize 35
   SetTextColor 255 255 255
   SetBorderColor 50 2 68
@@ -100,13 +100,6 @@ Show
   PlayAlertSound 2 50
 
 
-Show
-	Class "Currency"
-  BaseType   "Catalyst" "Essence of"
-	SetFontSize 38
-  SetTextColor 170 70 201
-  SetBorderColor 0 0 0
-  SetBackgroundColor 0 0 0
 
 
 #--------------------------------

@@ -2,13 +2,13 @@
 # Unique Accessories (เครื่องประดับ Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 370 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 364 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Mageblood 537.5d | Headhunter 304.0d | The Gnashing Sash 196.7d | Kalandra's Touch 51.9d
+# Mageblood 706.8d | Headhunter 288.2d | The Gnashing Sash 207.9d | Kalandra's Touch 73.4d
 Show
   Rarity Unique
   BaseType == "Heavy Belt" "Ring" "Utility Belt" "Wide Belt"
@@ -19,12 +19,12 @@ Show
   PlayAlertSound 6 200
   PlayEffect Red
   MinimapIcon 0 Red Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
+  CustomAlertSound "dzx_filter/soundeffect/type-01/unique_top.wav" 100
 
 #--------------------------------
 # Tier A: 5.0+ Divine
 #--------------------------------
-# Bursting Decay 9.4d
+# Bursting Decay 8.4d
 Show
   Rarity Unique
   BaseType == "Unset Ring"
@@ -35,15 +35,15 @@ Show
   PlayAlertSound 6 200
   PlayEffect Red
   MinimapIcon 0 Red Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
+  CustomAlertSound "dzx_filter/soundeffect/type-01/unique_top.wav" 100
 
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# The Taming 2.6d
+# The Taming 2.7d | Astramentis 1.8d
 Show
   Rarity Unique
-  BaseType == "Prismatic Ring"
+  BaseType == "Prismatic Ring" "Stellar Amulet"
   SetFontSize 40
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -56,10 +56,10 @@ Show
 #--------------------------------
 # Tier C: 0.25+ Divine
 #--------------------------------
-# Astramentis 340ex | Original Sin 132ex | Defiance of Destiny 101ex
+# Original Sin 200ex | Dream Fragments 110ex | Defiance of Destiny 100ex
 Show
   Rarity Unique
-  BaseType == "Amethyst Ring" "Jade Amulet" "Stellar Amulet"
+  BaseType == "Amethyst Ring" "Jade Amulet" "Sapphire Ring"
   SetFontSize 40
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255
@@ -72,10 +72,10 @@ Show
 #--------------------------------
 # Tier D: 0.08+ Divine
 #--------------------------------
-# Berek's Grip 77ex | Dream Fragments 66ex | Andvarius 55ex | Xoph's Blood 34ex
+# Berek's Grip 77ex | Andvarius 61ex | Coward's Legacy 61ex | Xoph's Blood 40ex | Fireflower 32ex
 Show
   Rarity Unique
-  BaseType == "Amber Amulet" "Gold Ring" "Sapphire Ring" "Two-Stone Ring"
+  BaseType == "Amber Amulet" "Gold Ring" "Mail Belt" "Solar Amulet" "Two-Stone Ring"
   SetFontSize 38
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255

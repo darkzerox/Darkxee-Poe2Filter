@@ -2,13 +2,13 @@
 # Unique Flasks & Charms (ขวดและเครื่องราง Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 370 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 364 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Rite of Passage 167.2d
+# Rite of Passage 200.3d
 Show
   Rarity Unique
   BaseType == "Golden Charm"
@@ -19,15 +19,15 @@ Show
   PlayAlertSound 6 200
   PlayEffect Red
   MinimapIcon 0 Red Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
+  CustomAlertSound "dzx_filter/soundeffect/type-01/unique_top.wav" 100
 
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# Cradle of Blood 1.3d
+# Lavianga's Spirits 1.6d | Cradle of Blood 1.4d | The Fall of the Axe 1.1d
 Show
   Rarity Unique
-  BaseType == "Anemic Flask"
+  BaseType == "Anemic Flask" "Gargantuan Mana Flask" "Silver Charm"
   SetFontSize 40
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -40,31 +40,15 @@ Show
 #--------------------------------
 # Tier C: 0.25+ Divine
 #--------------------------------
-# Lavianga's Spirits 357ex | The Fall of the Axe 357ex | For Utopia 149ex
+# For Utopia 170ex | Uhtred's Chalice 122ex
 Show
   Rarity Unique
-  BaseType == "Gargantuan Mana Flask" "Silver Charm" "Stone Charm"
+  BaseType == "Stone Charm" "Transcendent Mana Flask"
   SetFontSize 40
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255
   SetBackgroundColor 53 13 13 255
   PlayAlertSound 3 200
   PlayEffect Red Temp
-  MinimapIcon 1 Brown Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
-
-#--------------------------------
-# Tier D: 0.08+ Divine
-#--------------------------------
-# Uhtred's Chalice 83ex | Nascent Hope 33ex | Melting Maelstrom 30ex
-Show
-  Rarity Unique
-  BaseType == "Thawing Charm" "Transcendent Mana Flask" "Ultimate Mana Flask"
-  SetFontSize 38
-  SetTextColor 175 96 37 255
-  SetBorderColor 175 96 37 255
-  SetBackgroundColor 53 13 13 255
-  PlayAlertSound 3 200
-  PlayEffect Brown Temp
   MinimapIcon 1 Brown Star
   CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100

@@ -17,6 +17,7 @@ Show
   
  
 Show 
+  Rarity < Unique
   Class "Relic"
   SetTextColor 30 233 148
   SetBorderColor 30 233 148

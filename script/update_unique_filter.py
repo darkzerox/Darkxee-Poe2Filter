@@ -35,6 +35,8 @@ API_ROOT = "https://api.poe2scout.com/poe2"
 BASE_ITEMS_URL = "https://repoe-fork.github.io/poe2/base_items.min.json"
 USER_AGENT = "dzx-filter-poe2-builder"
 SOUND = '"dzx_filter/soundeffect/type-01/unique.mp3" 100'
+TOP_SOUND = '"dzx_filter/soundeffect/type-01/unique_top.wav" 100'
+TOP_TIERS = ("S", "A")
 
 DEFAULT_SETTINGS: Dict = {
     "enabled": True,
@@ -163,7 +165,7 @@ def price_label(divine: float, ex_per_divine: float) -> str:
     return "{:.1f}d".format(divine) if divine >= 1 else "{:.0f}ex".format(divine * ex_per_divine)
 
 
-def style_lines(style: TierStyle) -> List[str]:
+def style_lines(style: TierStyle, sound: str = SOUND) -> List[str]:
     return [
         "  SetFontSize {}".format(style.font_size),
         "  SetTextColor " + style.text,
@@ -172,7 +174,7 @@ def style_lines(style: TierStyle) -> List[str]:
         "  PlayAlertSound " + style.sound,
         "  PlayEffect " + style.effect,
         "  MinimapIcon " + style.minimap,
-        "  CustomAlertSound " + SOUND,
+        "  CustomAlertSound " + sound,
     ]
 
 
@@ -203,7 +205,7 @@ def render(category: str, league: str, ex_per_divine: float, settings: Dict,
             "Show",
             "  Rarity Unique",
             "  BaseType == " + " ".join(quote(i.base) for i in sorted(group, key=lambda i: i.base)),
-        ] + style_lines(TIER_STYLES[tier["name"]]) + [""]
+        ] + style_lines(TIER_STYLES[tier["name"]], TOP_SOUND if tier["name"] in TOP_TIERS else SOUND) + [""]
     return "\n".join(lines)
 
 

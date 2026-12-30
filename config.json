@@ -111,6 +111,7 @@
       "gear/ring.filter",
       "gear/flasks.filter",
       "gear/charms.filter",
+      "fallback_currency.filter",
       "unique/olroths_legacy.filter",
       "unique/accessory.filter",
       "unique/armour.filter",
@@ -132,6 +133,7 @@
       "content/ritual_omen.filter",
       "currency.filter",
       "content/conquerors.filter",
+      "fallback_currency.filter",
       "gear/rarity_unique.filter",
       "gear/rarity_rare.filter",
       "gear/rarity_magic.filter"
@@ -170,6 +172,7 @@
       "gear/ring.filter",
       "gear/flasks.filter",
       "gear/charms.filter",
+      "fallback_currency.filter",
       "unique/olroths_legacy.filter",
       "unique/accessory.filter",
       "unique/armour.filter",

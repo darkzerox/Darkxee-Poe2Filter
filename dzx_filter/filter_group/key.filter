@@ -11,6 +11,8 @@ Show
   PlayEffect Brown
   MinimapIcon 1 Brown Square
   SetFontSize 40
+  CustomAlertSound "dzx_filter/soundeffect/type-01/key.wav" 100
+
 
 Show
   BaseType "Simulacrum" 
@@ -21,6 +23,8 @@ Show
   PlayEffect Brown
   MinimapIcon 1 Brown Square
   SetFontSize 38
+  CustomAlertSound "dzx_filter/soundeffect/type-01/key.wav" 100
+
 
 Show
   BaseType  "Breachstone" "Cowardly Fate" "Deadly Fate" "Victorious Fate" "Expedition Logbook" "Test of"
@@ -31,6 +35,8 @@ Show
   PlayEffect Brown
   MinimapIcon 1 Brown Square
   SetFontSize 42
+  CustomAlertSound "dzx_filter/soundeffect/type-01/key.wav" 100
+
 
 Show
   Rarity < Unique
@@ -42,6 +48,8 @@ Show
   PlayEffect Brown
   MinimapIcon 1 Yellow Square
   SetFontSize 40
+  CustomAlertSound "dzx_filter/soundeffect/type-01/key.wav" 100
+
 
 Hide
   BaseType "Barya" "Ultimatum"
@@ -88,6 +96,8 @@ Show
   PlayEffect Brown
   MinimapIcon 1 Brown Square
   SetFontSize 40
+  CustomAlertSound "dzx_filter/soundeffect/type-01/key.wav" 100
+
 
 Show
 	Class == "Instance Local Items" "Quest Items"

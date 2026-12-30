@@ -10,7 +10,7 @@ Show
 	ItemLevel >= 81
 	Sockets == 3
 	Rarity < Unique
-  Class "Quarterstaves" "Two Hand Maces" "Bows" "Crossbows" "Staves" "Body Armours" 
+  Class "Quarterstaves" "Two Hand Maces" "Bows" "Crossbows" "Staves" "Two Hand Swords" "Body Armours" 
 	SetFontSize 45
 	SetTextColor 255 140 0
 	SetBackgroundColor 50 0 0 200
@@ -24,7 +24,7 @@ Show
 	ItemLevel >= 81
 	Sockets == 2
 	Rarity < Unique
-  Class "Wands" "Sceptres" "Helmets" "Gloves" "Boots" "Shields" "One Hand Mace" "Focus" "Bucklers" "Targes" "One Hand Swords" "Daggers" "Spears"
+  Class "Wands" "Sceptres" "Helmets" "Gloves" "Boots" "Shields" "One Hand Mace" "Foci" "Bucklers" "Targes" "One Hand Swords" "Daggers" "Spears"
 	SetFontSize 45
 	SetTextColor 255 140 0
 	SetBackgroundColor 50 0 0 200
@@ -37,7 +37,7 @@ Show
 Show  
 	ItemLevel >= 81
 	Rarity Normal 
-	BaseType ==  "Gemini Bow" "Volant Quiver" "Visceral Quiver" "Heavy Belt" "Attuned Wand" "Siphoning Wand" "Dueling Wand" "Rattling Sceptre" "Forked Spear" "Sleek Jacket" "Dragonscale Boots" "Sandsworn Sandals" "Quickslip Shoes" "Vile Robe" "Jade Tiara" "Slipstrike Vest" "Ancestral Tiara" "Kamasan Tiara" "Polished Bracers" "Secured Wraps" "Daggerfoot Shoes"
+	BaseType ==  "Gemini Bow" "Warmonger Bow" "Volant Quiver" "Visceral Quiver" "Heavy Belt" "Attuned Wand" "Siphoning Wand" "Dueling Wand" "Rattling Sceptre" "Forked Spear" "Sleek Jacket" "Dragonscale Boots" "Sandsworn Sandals" "Quickslip Shoes" "Vile Robe" "Jade Tiara" "Slipstrike Vest" "Ancestral Tiara" "Kamasan Tiara" "Polished Bracers" "Secured Wraps" "Daggerfoot Shoes"
 	SetFontSize 40
 	SetTextColor 255 0 0
 	SetBackgroundColor 50 0 0 200

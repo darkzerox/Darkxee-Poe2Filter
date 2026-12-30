@@ -2,13 +2,13 @@
 # Unique Weapons (อาวุธ Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 370 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 364 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Runeseeker's Call 276.0d | INCOMPLETE 94.8d
+# Runeseeker's Call 280.2d | INCOMPLETE 86.1d
 Show
   Rarity Unique
   BaseType == "Dull Hatchet" "Runic Fork"
@@ -19,12 +19,12 @@ Show
   PlayAlertSound 6 200
   PlayEffect Red
   MinimapIcon 0 Red Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
+  CustomAlertSound "dzx_filter/soundeffect/type-01/unique_top.wav" 100
 
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# Makoto 4.0d | Belmund's Bane 3.1d | Twisted Empyrean 3.0d | Agnar 2.2d
+# Makoto 4.1d | Belmund's Bane 3.2d | Twisted Empyrean 3.0d | Agnar 2.3d
 Show
   Rarity Unique
   BaseType == "Aberrant Sledge" "Cursed Blade" "Vampiric Longsword" "Winged Dagger"
@@ -40,10 +40,10 @@ Show
 #--------------------------------
 # Tier C: 0.25+ Divine
 #--------------------------------
-# Benevolence 341ex | Sacred Flame 130ex
+# Benevolence 293ex | Guiding Palm of the Mind 211ex | Brutus' Lead Sprinkler 117ex | The Hammer of Faith 105ex
 Show
   Rarity Unique
-  BaseType == "Commander Sword" "Shrine Sceptre"
+  BaseType == "Commander Sword" "Giant Maul" "Morning Star" "Shrine Sceptre"
   SetFontSize 40
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255
@@ -56,11 +56,10 @@ Show
 #--------------------------------
 # Tier D: 0.08+ Divine
 #--------------------------------
-# Doomfletch 87ex | The Hammer of Faith 76ex | Sable Edge 66ex | Periphery 63ex | Brutus' Lead Sprinkler 56ex
-# Mjölner 35ex
+# Doomfletch 76ex | Sable Edge 66ex | Periphery 63ex
 Show
   Rarity Unique
-  BaseType == "Composite Bow" "Covetous Blade" "Giant Maul" "Heartwood Shortbow" "Morning Star" "Torment Club"
+  BaseType == "Composite Bow" "Covetous Blade" "Heartwood Shortbow"
   SetFontSize 38
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255

@@ -4,6 +4,18 @@
 # Must come right after market_value.filter, which already shows runes/liquids
 # worth 0.1+ Divine (live poe.ninja prices). Everything that reaches here is cheap.
 
+# Vision runes are not on poe.ninja (excluded in config market_value), so market_value.filter
+# never shows them. poe2scout 2026-12-30: Perfect ~328ex, Greater ~103ex -> keep them.
+Show
+  Class == "Augment"
+  BaseType == "Perfect Vision Rune" "Greater Vision Rune"
+  SetFontSize 40
+  SetTextColor 13 228 217
+  SetBorderColor 42 250 233
+  SetBackgroundColor 5 46 84
+  PlayEffect Red
+  MinimapIcon 0 Red Star
+
 Hide
   Class == "Augment"
   BaseType "Rune"

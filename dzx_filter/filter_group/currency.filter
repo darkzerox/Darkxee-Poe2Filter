@@ -151,14 +151,3 @@ Show
   SetFontSize 32
   PlayAlertSound 1 20
   DisableDropSound
-
-
-# Unknown currency
-Show
-  Class "Currency"
-  SetTextColor 255 255 255
-  SetBorderColor  255 255 255
-  SetBackgroundColor 47 10 61
-  PlayAlertSound 2 200
-  MinimapIcon 1 White Circle
-  SetFontSize 32

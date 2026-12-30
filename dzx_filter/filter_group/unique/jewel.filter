@@ -2,13 +2,13 @@
 # Unique Jewels (อัญมณี Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 370 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 364 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Voices 653.4d
+# Voices 1046.9d
 Show
   Rarity Unique
   BaseType == "Sapphire"
@@ -19,12 +19,12 @@ Show
   PlayAlertSound 6 200
   PlayEffect Red
   MinimapIcon 0 Red Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
+  CustomAlertSound "dzx_filter/soundeffect/type-01/unique_top.wav" 100
 
 #--------------------------------
 # Tier A: 5.0+ Divine
 #--------------------------------
-# Pale Sovereign's Demand 12.3d | Grand Spectrum 5.7d
+# Pale Sovereign's Demand 9.9d | Grand Spectrum 7.0d
 Show
   Rarity Unique
   BaseType == "Diamond" "Ruby"
@@ -35,12 +35,12 @@ Show
   PlayAlertSound 6 200
   PlayEffect Red
   MinimapIcon 0 Red Star
-  CustomAlertSound "dzx_filter/soundeffect/type-01/unique.mp3" 100
+  CustomAlertSound "dzx_filter/soundeffect/type-01/unique_top.wav" 100
 
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# Against the Darkness 1.9d | Undying Hate 1.8d
+# Heroic Tragedy 4.8d | Against the Darkness 2.2d
 Show
   Rarity Unique
   BaseType == "Time-Lost Diamond" "Timeless Jewel"

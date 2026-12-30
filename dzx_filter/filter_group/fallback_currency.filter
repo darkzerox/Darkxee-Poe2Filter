@@ -1,0 +1,28 @@
+#------------------------------------------------------------------------------
+# Fallbacks for currency / augments not styled by any earlier file
+#------------------------------------------------------------------------------
+# Must come after soul_core, idol and every content/*.filter, or it hides their tiers.
+
+Show 
+  Class ==  "Augment"
+  SetTextColor 30 233 148
+  PlayEffect Cyan Temp
+  SetFontSize 34
+
+Show
+	Class "Currency"
+  BaseType   "Catalyst" "Essence of"
+	SetFontSize 38
+  SetTextColor 170 70 201
+  SetBorderColor 0 0 0
+  SetBackgroundColor 0 0 0
+
+# Unknown currency
+Show
+  Class "Currency"
+  SetTextColor 255 255 255
+  SetBorderColor  255 255 255
+  SetBackgroundColor 47 10 61
+  PlayAlertSound 2 200
+  MinimapIcon 1 White Circle
+  SetFontSize 32

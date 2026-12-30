@@ -13,7 +13,7 @@
 # มีแสงสีแดงชี้ขึ้นฟ้าถาวร (PlayEffect Red) และไอคอนดาวสีแดงบนแผนที่ย่อ (MinimapIcon 0 Red Star)
 Show  
 	Class == "Augment"
-	BaseType == "Countess Seske's Rune of Archery" "Courtesan Mannan's Rune of Cruelty" "Farrul's Rune of the Chase" "Hedgewitch Assandra's Rune of Wisdom" "Astrid's Creativity" "Cadigan's Epiphany" "Perfect Glacial Rune" "Greater Rune of Alacrity" "Perfect Iron Rune" "Perfect Storm Rune" "Perfect Inspiration Rune" "Perfect Ward Rune" "Perfect Robust Rune" "Perfect Resolve Rune" "Perfect Desert Rune" "Serle's Triumph" "Greater Rune of Leadership" "Cadigan's Epiphany"
+	BaseType == "Countess Seske's Rune of Archery" "Courtesan Mannan's Rune of Cruelty" "Farrul's Rune of the Chase" "Hedgewitch Assandra's Rune of Wisdom" "Astrid's Creativity" "Cadigan's Epiphany" "Perfect Glacial Rune" "Greater Rune of Alacrity" "Perfect Iron Rune" "Perfect Storm Rune" "Perfect Inspiration Rune" "Perfect Ward Rune" "Perfect Robust Rune" "Perfect Resolve Rune" "Perfect Desert Rune" "Serle's Triumph" "Greater Rune of Leadership" "Cadigan's Epiphany" "Perfect Vision Rune" "Greater Vision Rune"
 	SetFontSize 40
   SetTextColor 13 228 217
   SetBorderColor 42 250 233
@@ -28,6 +28,8 @@ Show
 # แสดงผลด้วยตัวอักษรสีฟ้าสว่าง ขอบสีฟ้า พื้นหลังน้ำเงินเข้ม (เหมือน Tier S)
 # ขนาดอักษร 35
 # มีแสงสีน้ำเงินชี้ขึ้นฟ้าถาวร (PlayEffect Blue) และไอคอนดาวสีน้ำเงินบนแผนที่ย่อ (MinimapIcon 0 Blue Star)
+  CustomAlertSound "dzx_filter/soundeffect/type-01/rune.wav" 100
+
 Show # รูน เครื่องราง โซลคอร์  Tier S
 	Class == "Augment"
 	BaseType == "Craiceann's Rune of Warding" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Greater Rune of Tithing" "Lady Hestra's Rune of Winter" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Saqawal's Rune of the Sky" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Greater Rune of Leadership" "Greater Rune of Alacrity" "Perfect Iron Rune"
@@ -45,6 +47,8 @@ Show # รูน เครื่องราง โซลคอร์  Tier S
 # แสดงผลด้วยตัวอักษรสีฟ้าสว่าง ขอบน้ำเงิน พื้นหลังน้ำเงินเข้ม
 # ขนาดอักษร 35
 # มีแสงสีเขียวชี้ขึ้นฟ้าถาวร (PlayEffect Green)
+  CustomAlertSound "dzx_filter/soundeffect/type-01/rune.wav" 100
+
 Show
   BaseType == "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Recovery" "Craiceann's Rune of Warding" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Farrul's Rune of the Chase" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Lady Hestra's Rune of Winter" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Saqawal's Rune of the Sky" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Lesser Resolve Rune"
   SetTextColor 13 228 217
@@ -77,10 +81,3 @@ Show
   SetTextColor 30 233 148
   PlayEffect Cyan Temp
   SetFontSize 34
-
-Show 
-  Class ==  "Augment"
-  SetTextColor 30 233 148
-  PlayEffect Cyan Temp
-  SetFontSize 34
-

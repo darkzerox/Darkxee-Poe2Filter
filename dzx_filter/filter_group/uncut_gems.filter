@@ -44,6 +44,8 @@ Show
   SetBorderColor 211 82 35
   PlayAlertSound 6 200
   PlayEffect Orange
+  CustomAlertSound "dzx_filter/soundeffect/type-01/gem.wav" 100
+
 
 Show
   GemLevel = 19

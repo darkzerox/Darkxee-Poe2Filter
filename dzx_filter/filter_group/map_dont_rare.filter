@@ -11,7 +11,7 @@ Hide
   ItemLevel <= 83
   AreaLevel >= 79
   UnidentifiedItemTier <= 4
-  Class "Body Armour" "Boots" "Gloves" "Helmets" "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Shields" "Staves" "Two Hand Maces" "Wands" "Bucklers" "Targes" "One Hand Swords" "Two Hand Swords" "Daggers" "Traps" "spears" "belts" "rings" "Talismans"
+  Class "Body Armour" "Boots" "Gloves" "Helmets" "Bows" "Crossbows" "Foci" "One Hand Maces" "Quivers" "Quarterstaves" "Sceptres" "Shields" "Staves" "Two Hand Maces" "Wands" "Bucklers" "Targes" "One Hand Swords" "Two Hand Swords" "Daggers" "Traps" "Spears" "Belts" "Rings" "Talismans"
 
 Hide
   Rarity Normal Magic
