@@ -2,13 +2,13 @@
 # Unique Weapons (อาวุธ Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 364 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 369 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Runeseeker's Call 280.2d | INCOMPLETE 86.1d
+# Runeseeker's Call 276.6d | INCOMPLETE 85.0d
 Show
   Rarity Unique
   BaseType == "Dull Hatchet" "Runic Fork"
@@ -24,7 +24,7 @@ Show
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# Makoto 4.1d | Belmund's Bane 3.2d | Twisted Empyrean 3.0d | Agnar 2.3d
+# Makoto 4.0d | Belmund's Bane 3.1d | Twisted Empyrean 3.0d | Agnar 2.3d
 Show
   Rarity Unique
   BaseType == "Aberrant Sledge" "Cursed Blade" "Vampiric Longsword" "Winged Dagger"

@@ -2,13 +2,13 @@
 # Unique Accessories (เครื่องประดับ Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 364 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 369 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Mageblood 706.8d | Headhunter 288.2d | The Gnashing Sash 207.9d | Kalandra's Touch 73.4d
+# Mageblood 697.9d | Headhunter 284.5d | The Gnashing Sash 205.3d | Kalandra's Touch 72.5d
 Show
   Rarity Unique
   BaseType == "Heavy Belt" "Ring" "Utility Belt" "Wide Belt"
@@ -24,7 +24,7 @@ Show
 #--------------------------------
 # Tier A: 5.0+ Divine
 #--------------------------------
-# Bursting Decay 8.4d
+# Bursting Decay 8.3d
 Show
   Rarity Unique
   BaseType == "Unset Ring"
@@ -40,7 +40,7 @@ Show
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# The Taming 2.7d | Astramentis 1.8d
+# The Taming 2.6d | Astramentis 1.8d
 Show
   Rarity Unique
   BaseType == "Prismatic Ring" "Stellar Amulet"

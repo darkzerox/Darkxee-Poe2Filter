@@ -2,13 +2,13 @@
 # Unique Flasks & Charms (ขวดและเครื่องราง Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 364 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 369 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Rite of Passage 200.3d
+# Rite of Passage 197.8d
 Show
   Rarity Unique
   BaseType == "Golden Charm"
@@ -24,7 +24,7 @@ Show
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# Lavianga's Spirits 1.6d | Cradle of Blood 1.4d | The Fall of the Axe 1.1d
+# Lavianga's Spirits 1.5d | Cradle of Blood 1.3d | The Fall of the Axe 1.1d
 Show
   Rarity Unique
   BaseType == "Anemic Flask" "Gargantuan Mana Flask" "Silver Charm"

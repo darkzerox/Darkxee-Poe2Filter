@@ -2,13 +2,13 @@
 # Unique Maps / Precursor Tablets (แผนที่ Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 364 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 369 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# Anoint in Blood 1.9d | Unforeseen Consequences 1.2d
+# Anoint in Blood 1.8d | Unforeseen Consequences 1.2d
 Show
   Rarity Unique
   BaseType == "Abyss Tablet" "Irradiated Tablet"

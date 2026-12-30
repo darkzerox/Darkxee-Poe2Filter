@@ -2,13 +2,13 @@
 # Unique Armour (เกราะ Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 364 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 369 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Temporalis 4703.2d
+# Temporalis 4643.8d
 Show
   Rarity Unique
   BaseType == "Silk Robe"
@@ -24,10 +24,10 @@ Show
 #--------------------------------
 # Tier A: 5.0+ Divine
 #--------------------------------
-# The Fallen Formation 36.2d | The Master's Reach 20.0d | The Vertex 7.2d | The Wanderer 6.6d | Morior Invictus 5.4d
+# The Fallen Formation 35.8d | The Master's Reach 19.8d | The Vertex 7.1d | The Wanderer 6.5d
 Show
   Rarity Unique
-  BaseType == "Grand Regalia" "Lamellar Mail" "Leather Vest" "Tethering Bands" "Tribal Mask"
+  BaseType == "Lamellar Mail" "Leather Vest" "Tethering Bands" "Tribal Mask"
   SetFontSize 43
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -40,11 +40,11 @@ Show
 #--------------------------------
 # Tier B: 1.0+ Divine
 #--------------------------------
-# Sandstorm Visage 3.1d | Hateforge 3.1d | Death Articulated 2.3d | Svalinn 2.1d | Pragmatism 1.6d
-# Sine Aequo 1.1d | The Hallowed Monarch 1.0d
+# Morior Invictus 4.1d | Sandstorm Visage 3.0d | Hateforge 3.0d | Death Articulated 2.3d | Svalinn 2.1d
+# Sine Aequo 1.0d | Pragmatism 1.0d
 Show
   Rarity Unique
-  BaseType == "Chain Tiara" "Crucible Tower Shield" "Explorer Armour" "Grand Manchettes" "Lavish Crown" "Moulded Mitts" "Ornate Gauntlets"
+  BaseType == "Chain Tiara" "Crucible Tower Shield" "Explorer Armour" "Grand Manchettes" "Grand Regalia" "Moulded Mitts" "Ornate Gauntlets"
   SetFontSize 40
   SetTextColor 238 238 238
   SetBorderColor 53 13 13 255
@@ -57,11 +57,11 @@ Show
 #--------------------------------
 # Tier C: 0.25+ Divine
 #--------------------------------
-# Rathpith Globe 277ex | Kaom's Heart 189ex | Seven-League Step 183ex | Tabula Rasa 165ex | The Bringer of Rain 142ex
-# Greymake 135ex | Irongrasp 119ex | Prism Guardian 98ex | Loreweave 96ex
+# The Hallowed Monarch 366ex | Rathpith Globe 277ex | Tabula Rasa 192ex | Kaom's Heart 189ex | Seven-League Step 183ex
+# The Bringer of Rain 142ex | Greymake 135ex | Prism Guardian 98ex | Loreweave 96ex
 Show
   Rarity Unique
-  BaseType == "Brimmed Helm" "Conqueror Plate" "Decorated Helm" "Featherweight Boots" "Garment" "Intricate Crest Shield" "Ornate Ringmail" "Sacred Focus" "Vagabond Armour"
+  BaseType == "Brimmed Helm" "Conqueror Plate" "Decorated Helm" "Featherweight Boots" "Garment" "Intricate Crest Shield" "Lavish Crown" "Ornate Ringmail" "Sacred Focus"
   SetFontSize 40
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255
@@ -74,11 +74,11 @@ Show
 #--------------------------------
 # Tier D: 0.08+ Divine
 #--------------------------------
-# Sunsplinter 85ex | Constricting Command 60ex | Crown of Eyes 59ex | Leopold's Applause 45ex | Cadiro's Gambit 44ex
-# Hand of Wisdom and Action 40ex | Aegis Aurora 30ex | Thrillsteel 30ex | Trampletoe 30ex
+# Sunsplinter 85ex | Irongrasp 83ex | Constricting Command 60ex | Crown of Eyes 59ex | Leopold's Applause 45ex
+# Cadiro's Gambit 44ex | Hand of Wisdom and Action 40ex | Aegis Aurora 30ex | Thrillsteel 30ex | Trampletoe 30ex
 Show
   Rarity Unique
-  BaseType == "Array Buckler" "Deified Crest Shield" "Embroidered Gloves" "Furtive Wraps" "Primed Quiver" "Spired Greathelm" "Trimmed Greaves" "Vermeil Circlet" "Viper Cap"
+  BaseType == "Array Buckler" "Deified Crest Shield" "Embroidered Gloves" "Furtive Wraps" "Primed Quiver" "Spired Greathelm" "Trimmed Greaves" "Vagabond Armour" "Vermeil Circlet" "Viper Cap"
   SetFontSize 38
   SetTextColor 175 96 37 255
   SetBorderColor 175 96 37 255

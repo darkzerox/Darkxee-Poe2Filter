@@ -2,13 +2,13 @@
 # Unique Jewels (อัญมณี Unique)
 #------------------------------------------------------------------------------
 # Auto-generated, do not edit by hand. Source: poe2scout.com, league: Conquerors of Wraeclast
-# 1 Divine = 364 Exalted. Regenerate: python script/update_unique_filter.py
+# 1 Divine = 369 Exalted. Regenerate: python script/update_unique_filter.py
 # Tune tiers and exclusions under "unique_value" in config.json
 
 #--------------------------------
 # Tier S: 50.0+ Divine
 #--------------------------------
-# Voices 1046.9d
+# Voices 1033.7d
 Show
   Rarity Unique
   BaseType == "Sapphire"
@@ -24,7 +24,7 @@ Show
 #--------------------------------
 # Tier A: 5.0+ Divine
 #--------------------------------
-# Pale Sovereign's Demand 9.9d | Grand Spectrum 7.0d
+# Pale Sovereign's Demand 9.8d | Grand Spectrum 7.0d
 Show
   Rarity Unique
   BaseType == "Diamond" "Ruby"
