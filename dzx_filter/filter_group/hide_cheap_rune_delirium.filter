@@ -1,0 +1,15 @@
+#------------------------------------------------------------------------------
+# Don't-rare mode: hide cheap Runes and Delirium Liquids
+#------------------------------------------------------------------------------
+# Must come right after market_value.filter, which already shows runes/liquids
+# worth 0.1+ Divine (live poe.ninja prices). Everything that reaches here is cheap.
+
+Hide
+  Class == "Augment"
+  BaseType "Rune"
+  SetFontSize 18
+
+Hide
+  Class "Currency"
+  BaseType "Liquid"
+  SetFontSize 18

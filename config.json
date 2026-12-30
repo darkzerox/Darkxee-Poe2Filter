@@ -138,6 +138,7 @@
     ],
     "DONT_RARE_GROUP": [
       "market_value.filter",
+      "hide_cheap_rune_delirium.filter",
       "scroll_of_wisdom.filter",
       "gold.filter",
       "gacha.filter",
